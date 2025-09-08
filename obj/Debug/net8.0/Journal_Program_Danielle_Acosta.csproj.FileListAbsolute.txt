@@ -1,0 +1,14 @@
+C:\Users\Administrator\Downloads\Journal_Program_Danielle_Acosta_Full\bin\Debug\net8.0\Journal_Program_Danielle_Acosta.exe
+C:\Users\Administrator\Downloads\Journal_Program_Danielle_Acosta_Full\bin\Debug\net8.0\Journal_Program_Danielle_Acosta.deps.json
+C:\Users\Administrator\Downloads\Journal_Program_Danielle_Acosta_Full\bin\Debug\net8.0\Journal_Program_Danielle_Acosta.runtimeconfig.json
+C:\Users\Administrator\Downloads\Journal_Program_Danielle_Acosta_Full\bin\Debug\net8.0\Journal_Program_Danielle_Acosta.dll
+C:\Users\Administrator\Downloads\Journal_Program_Danielle_Acosta_Full\bin\Debug\net8.0\Journal_Program_Danielle_Acosta.pdb
+C:\Users\Administrator\Downloads\Journal_Program_Danielle_Acosta_Full\obj\Debug\net8.0\Journal_Program_Danielle_Acosta.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Downloads\Journal_Program_Danielle_Acosta_Full\obj\Debug\net8.0\Journal_Program_Danielle_Acosta.AssemblyInfoInputs.cache
+C:\Users\Administrator\Downloads\Journal_Program_Danielle_Acosta_Full\obj\Debug\net8.0\Journal_Program_Danielle_Acosta.AssemblyInfo.cs
+C:\Users\Administrator\Downloads\Journal_Program_Danielle_Acosta_Full\obj\Debug\net8.0\Journal_Program_Danielle_Acosta.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Downloads\Journal_Program_Danielle_Acosta_Full\obj\Debug\net8.0\Journal_Program_Danielle_Acosta.dll
+C:\Users\Administrator\Downloads\Journal_Program_Danielle_Acosta_Full\obj\Debug\net8.0\refint\Journal_Program_Danielle_Acosta.dll
+C:\Users\Administrator\Downloads\Journal_Program_Danielle_Acosta_Full\obj\Debug\net8.0\Journal_Program_Danielle_Acosta.pdb
+C:\Users\Administrator\Downloads\Journal_Program_Danielle_Acosta_Full\obj\Debug\net8.0\Journal_Program_Danielle_Acosta.genruntimeconfig.cache
+C:\Users\Administrator\Downloads\Journal_Program_Danielle_Acosta_Full\obj\Debug\net8.0\ref\Journal_Program_Danielle_Acosta.dll
